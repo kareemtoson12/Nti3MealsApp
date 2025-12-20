@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1071856009110",
+    "project_id": "nti3test",
+    "storage_bucket": "nti3test.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1071856009110:android:1b823294f960551d2267b7",
+        "android_client_info": {
+          "package_name": "com.example.project_10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsGPkQEnYgUh-JMDBm0O3--RUYpY3QUn8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
