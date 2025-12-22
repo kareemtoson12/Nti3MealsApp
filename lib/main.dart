@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:project_10/core/firebase/firebase_db.dart';
 import 'package:project_10/features/auth/cubit/logic.dart';
+import 'package:project_10/features/home/cubit/logic.dart';
 import 'package:project_10/features/splash/pages/splash_screen.dart';
 import 'package:project_10/firebase_options.dart';
 
@@ -24,6 +25,11 @@ class MyApp extends StatelessWidget {
           //auth cubit
           BlocProvider(
             create: (context) => AuthCubit(firebaseDB: FirebaseDB()),
+          ),
+
+          //home cubit
+          BlocProvider(
+            create: (context) => HomeCubit(firebaseDb: FirebaseDB()),
           ),
         ],
         child: MaterialApp(
